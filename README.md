@@ -43,6 +43,8 @@ The project uses Python, MySQL, SQL, and Power BI to perform data cleaning, expl
 
 ## Power BI Dashboards
 
+![Retail Sales Power BI Dashboard](images/dashboard.png)
+
 ### Page 1: Retail Sales Analysis
 - Total Sales
 - Total Profit
