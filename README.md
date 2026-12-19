@@ -99,4 +99,9 @@ Retail-Sales-Analysis/
 7. Open the Power BI dashboard from the `powerbi` folder.
 
 ## Author
-Data Analytics Portfolio Project
+
+**Omkar Anant Deshmukh**
+
+- GitHub: [omkardeshmukh208-oss](https://github.com/omkardeshmukh208-oss)
+- LinkedIn: [Omkar Deshmukh](https://www.linkedin.com/in/omkar-deshmukh-b4381131b/)
+- Email: omkardeshmukh208@gmail.com
